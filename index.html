@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hermin Salon Makassar</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400&display=swap">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Facial, spa, pijat, dan perawatan rambut di Makassar sejak 1989.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Hermin Salon Makassar">
+<meta property="og:description" content="Facial, spa, pijat, dan perawatan rambut di Makassar sejak 1989. Reservasi lewat WhatsApp.">
+<meta property="og:image" content="https://at-solutions-tech.github.io/hermin-salon/aset/pratinjau.jpg">
+<meta property="og:url" content="https://at-solutions-tech.github.io/hermin-salon/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+@font-face{font-family:"Inter Tight";src:url(aset/InterTight-var.woff2) format("woff2");font-weight:100 900}
+:root{--krem:#FBF5EC;--pasir:#F0E2D0;--anggur:#7A1428;--tinta:#2E1519;--redup:#6B4A4A;--emas:#B98A44}
+*{box-sizing:border-box;margin:0}
+body{background:var(--krem);color:var(--tinta);font:400 18px/1.6 "Inter Tight",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--emas);outline-offset:3px}
+.bungkus{max-width:1280px;margin:auto;padding:0 48px}
+header .bungkus{display:flex;align-items:center;gap:36px;height:80px}
+header{position:sticky;top:0;z-index:5;background:#FBF5ECE8;backdrop-filter:blur(14px)}
+.merek{font:700 25px/1 Georgia,Gelasio,serif;letter-spacing:.14em;color:var(--anggur);margin-right:auto}
+.merek small{display:block;font:500 12px/1 "Inter Tight",sans-serif;letter-spacing:.02em;color:var(--redup);margin-top:7px}
+nav{display:flex;gap:32px;font-size:16px;font-weight:500}
+nav a:hover{color:var(--anggur)}
+.tombol{display:inline-flex;align-items:center;justify-content:center;gap:11px;min-height:56px;padding:0 28px;border-radius:28px;background:var(--anggur);color:#fff;font-weight:600;font-size:17px;white-space:nowrap}
+.tombol:hover{background:#5F0E1E}
+.tombol svg{width:22px;height:22px;flex:none}
+header .tombol{min-height:46px;padding:0 22px;font-size:15px;background:none;color:var(--anggur);box-shadow:inset 0 0 0 1.5px var(--anggur)}
+.pembuka{display:grid;grid-template-columns:1.08fr 1fr;gap:56px;align-items:center;min-height:calc(100vh - 80px);padding-top:12px;padding-bottom:48px}
+h1{font:400 clamp(39px,4.9vw,68px)/1.1 Georgia,Gelasio,serif;letter-spacing:-.02em;text-wrap:balance}
+h1 em{color:var(--anggur);font-style:italic}
+.isi{max-width:30em;margin:26px 0 34px;color:var(--redup);font-size:19px;text-wrap:pretty}
+.aksi{display:flex;align-items:center;gap:30px;flex-wrap:wrap}
+.tautan{font-weight:600;color:var(--anggur);border-bottom:1.5px solid var(--emas);padding:4px 0}
+dl{display:flex;gap:40px;margin-top:52px;padding-top:26px;border-top:1px solid #DCC8B0}
+dt{font:400 25px/1.2 Georgia,Gelasio,serif;color:var(--anggur);white-space:nowrap}
+dd{margin:5px 0 0;font-size:15px;color:var(--redup)}
+.gambar{position:relative;justify-self:end;width:min(100%,520px)}
+.gambar svg{display:block;width:100%;height:auto;overflow:visible}
+.menu{display:none}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+.bagian{padding-top:104px;padding-bottom:104px}
+h2{font:400 clamp(31px,3.4vw,46px)/1.15 Georgia,Gelasio,serif;letter-spacing:-.015em;text-wrap:balance}
+h3{font:400 25px/1.25 Georgia,Gelasio,serif;color:var(--anggur)}
+.tab{display:flex;gap:10px;margin:32px 0 0;flex-wrap:wrap}
+.tab[hidden]{display:none}
+.tab button{font:600 16px/1 "Inter Tight",sans-serif;min-height:46px;padding:0 22px;border:0;border-radius:23px;background:var(--pasir);color:var(--tinta);cursor:pointer}
+.tab button[aria-pressed=true]{background:var(--anggur);color:#fff}
+.tab button:focus-visible,summary:focus-visible{outline:3px solid var(--emas);outline-offset:3px}
+.panel{display:grid;grid-template-columns:1fr 1.7fr;gap:72px;margin-top:40px;padding-top:40px;border-top:1px solid #DCC8B0}
+.panel[hidden]{display:none}
+.panel h3{font-size:32px}
+.panel p{margin-top:14px;color:var(--redup)}
+.harga{list-style:none;padding:0}
+.harga li{display:flex;align-items:baseline;gap:12px;padding:13px 0;font-size:19px}
+.harga i{flex:1;border-bottom:1.5px dotted #C9AE8C}
+.harga b,td{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.harga small{display:block;font-size:15px;color:var(--redup);line-height:1.4}
+table{width:100%;border-collapse:collapse;font-size:18px;margin-bottom:10px}
+th{font-weight:400;text-align:left}thead th{font-size:15px;color:var(--redup);text-align:right}
+td{text-align:right}tr>*{padding:13px 0}tbody tr{border-bottom:1.5px dotted #C9AE8C}
+.cerita{background:var(--anggur);color:#FBF5EC}
+.cerita .bungkus{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding-top:96px;padding-bottom:96px}
+.tahun{font:italic 400 clamp(110px,18vw,250px)/.9 Georgia,Gelasio,serif;letter-spacing:-.05em;color:#E3B877}
+.cerita p:not(.tahun){margin-top:20px;font-size:19px;color:#F3E0D5}
+.alasan>div,.ulasan .bagian>div{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:44px}
+.alasan article{border-top:1.5px solid var(--emas);padding-top:22px}
+.alasan p{margin-top:10px;color:var(--redup)}
+.galeri{padding-top:0}
+.galeri>div{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px}
+.galeri figure{aspect-ratio:3/4;border-radius:200px 200px 0 0;border:1.5px dashed var(--emas);background:var(--pasir);display:grid;place-content:center;text-align:center;font-size:16px;color:var(--redup);padding:12px}
+.ulasan{background:var(--pasir)}
+.bintang{color:#8A5A14;letter-spacing:.12em;font-size:19px}
+blockquote{font:400 23px/1.45 Georgia,Gelasio,serif;margin:12px 0 16px}
+figcaption{font-size:16px;color:var(--redup)}
+.ulasan .tautan{display:inline-block;margin-top:44px}
+.lokasi>div{margin-top:40px}
+.lokasi .antar{max-width:38em;margin:16px 0 0}
+.peta svg{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 0 0 1px #DCC8B0}
+.peta .tanah{fill:#FDF9F2}.peta .rumah{fill:#EFE4D5;stroke:#E0CFB8}.peta .ramai{fill:#F7DDC3;stroke:#E6BF95}
+.peta .gang,.peta .kecil,.peta .besar{fill:none;stroke:#DDBE90;stroke-width:8;stroke-linejoin:round;stroke-linecap:round}
+.peta .kecil{stroke-width:17}.peta .besar{stroke:#D3A868;stroke-width:22}
+.peta .panah path{fill:none;stroke:#7A1428;stroke-width:1.600;stroke-linecap:round;stroke-linejoin:round;opacity:.65}
+.peta text{font:600 16px "Inter Tight",sans-serif;fill:#4B3335;stroke:#FFFCF7;stroke-width:4px;paint-order:stroke;stroke-linejoin:round}
+.tempat circle{fill:#8A5E1F;stroke:#fff;stroke-width:2}.tempat path{fill:none;stroke:#fff;stroke-width:1.700;stroke-linecap:round;stroke-linejoin:round}.peta .tempat text{fill:#6E4712}
+.peta text.nama{font-size:23px;font-weight:700;fill:var(--anggur);stroke-width:6px}.nama tspan{font-size:17px;font-weight:600}
+.peta a:hover text.nama{text-decoration:underline}.peta a:focus-visible{outline:3px solid var(--emas);outline-offset:4px}
+.lokasi .sumber{margin:14px 0 0;font-size:14px}.sumber a{text-decoration:underline}
+.musik{width:100%;border:0;background:none;color:#fff}.dok .musik{padding:0}
+.musik:hover{background:#FFFFFF24}
+.musik b{display:inline-block;min-width:1.700em;text-align:left;font-weight:600}
+.dial{flex:none;width:48px;height:48px}.dial path{stroke-width:2}
+.rel-dial{stroke:#FFFFFF2E}.busur{stroke:#F0CB93;stroke-dasharray:100 200;stroke-dashoffset:100;opacity:0;transition:stroke-dashoffset .6s ease-in-out,opacity .1s .5s}
+.titik{fill:#FFE9C4;transform-origin:24px 24px;transition:transform .6s ease-in-out}.daya{stroke:#FFFFFFD9;transition:stroke .3s}.corong{fill:#FFFFFFD9;transition:fill .3s}.hening,.bunyi{transition:opacity .3s}.bunyi,[aria-pressed=true] .hening{opacity:0}[aria-pressed=true] .bunyi{opacity:1}[aria-pressed=true] .corong{fill:#FFE9C4}
+[aria-pressed=true] .busur{stroke-dashoffset:0;opacity:1;transition-delay:0s}[aria-pressed=true] .titik{transform:rotate(240deg)}[aria-pressed=true] .daya{stroke:#FFE9C4}
+.dok a:focus-visible,.musik:focus-visible{outline:3px solid var(--emas);outline-offset:3px}
+.lokasi article{background:#fff;border-radius:20px;padding:36px;display:flex;flex-wrap:wrap;align-items:center}.lokasi article div{margin-right:auto}
+.lokasi p{margin:12px 0 0;color:var(--redup)}
+.lokasi .status{margin-top:4px}.lokasi .tautan{margin-left:26px}
+footer{border-top:1px solid #DCC8B0}
+footer .bungkus{display:flex;align-items:center;gap:30px;padding-top:40px;padding-bottom:116px;gap:14px}
+.sosial{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--emas);color:var(--anggur);transition:.2s}
+.sosial:hover{background:var(--anggur);color:#fff;box-shadow:none}
+.sosial svg{width:21px;height:21px}
+.pesan{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.panel .pesan p{flex-basis:100%;margin:0;font-weight:600;color:var(--tinta)}
+.pesan .tombol{min-height:50px;font-size:16px;padding:0 24px}
+.reservasi{padding-bottom:104px;scroll-margin-top:30px}
+.kartu{display:grid;grid-template-columns:1fr 1.7fr;gap:72px;padding:56px;border-radius:24px;background:#fff;box-shadow:0 0 0 1px #E9D9C3}
+.kartu p{margin-top:14px;color:var(--redup)}
+.isian{display:grid;grid-template-columns:1.3fr 1.2fr .9fr;gap:18px}.isian[hidden]{display:none}
+.isian label{display:block;min-width:0;font-size:16px;font-weight:600}
+.isian select,.isian input{display:block;width:100%;min-width:0;height:54px;margin-top:8px;padding:0 14px;border:1.5px solid #A98763;border-radius:14px;background:var(--krem);color:var(--tinta);font:500 17px "Inter Tight",sans-serif}
+.isian :focus-visible{outline:3px solid var(--emas);outline-offset:2px}
+.kartu .balon{grid-column:1/-1;margin:4px 0 22px;padding:18px 22px;border-radius:4px 18px 18px;background:var(--pasir);color:var(--tinta);font-size:17px}
+.kartu .catatan{font-size:15px}
+.status::before{content:"";display:inline-block;width:8px;height:8px;margin-right:7px;border-radius:50%;background:#A98763}
+.status.ya{color:#3F6B2E;font-weight:600}.status.ya::before{background:#5B9142}
+.tab button{transition:background .25s,color .25s}
+@keyframes ayun{from{transform:translateX(-10px)}to{transform:translateX(10px)}}
+@media(prefers-reduced-motion:no-preference){.helai{animation:ayun 6s ease-in-out infinite alternate}}
+.tanya{background:var(--pasir)}
+.tanya .bagian{display:grid;grid-template-columns:1fr 1.7fr;gap:72px}
+.tanya details{border-bottom:1px solid #C9AE8C}
+.tanya summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px;padding:12px 0;font-weight:600;font-size:19px;cursor:pointer;list-style:none}
+.tanya summary::-webkit-details-marker{display:none}
+.tanya summary::after{content:"+";font:400 30px/1 Georgia,Gelasio,serif;color:var(--anggur)}
+.tanya [open] summary::after{content:"–"}
+.tanya details p{padding:0 50px 24px 0;color:var(--redup)}
+.foto{display:grid;gap:14px;margin-top:26px}
+.foto img{display:block;width:100%;height:auto;aspect-ratio:1.6;object-fit:cover;border-radius:18px}
+.produk{padding-bottom:104px}
+.produk .bagian{padding-bottom:40px}
+.kepala{display:flex;align-items:end;justify-content:space-between;gap:32px}
+.kepala p{margin-top:14px;max-width:34em;color:var(--redup)}
+.geser{display:flex;gap:10px}
+.geser button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--anggur);background:none;color:var(--anggur);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.geser button:hover{background:var(--anggur);color:#fff}
+.geser svg{width:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.geser button:focus-visible,.rel:focus-visible{outline:3px solid var(--emas);outline-offset:3px}
+.rel{--tepi:max(48px,calc((100% - 1184px)/2));display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--tepi);scroll-padding:0 var(--tepi);scrollbar-width:none}
+.rel::-webkit-scrollbar{display:none}
+.rel img{flex:none;width:min(720px,84vw);height:auto;aspect-ratio:1080/580;object-fit:cover;border-radius:22px;scroll-snap-align:start}
+.produk .tautan{display:inline-block;margin-top:34px}
+.dok{position:fixed;right:28px;bottom:calc(24px + env(safe-area-inset-bottom));z-index:4;display:flex;flex-direction:column;padding:5px;border-radius:32px;background:var(--anggur);color:#fff;box-shadow:0 0 0 1.5px #E3B877,0 14px 34px #2E151959}
+.dok a,.musik{display:flex;flex-direction:row-reverse;align-items:center;min-width:48px;min-height:48px;padding:0 13px;border-radius:24px;font:600 16px/1 "Inter Tight",sans-serif;cursor:pointer;transition:background .2s}
+.label{max-width:0;opacity:0;overflow:hidden;white-space:nowrap;line-height:1.4;transition:max-width .35s ease,opacity .25s,padding .35s ease}
+.dok:has(:focus-visible) .label{max-width:7.500em;opacity:1;padding:0 12px 0 8px}
+@media(hover:hover){.dok:hover .label{max-width:7.500em;opacity:1;padding:0 12px 0 8px}}
+.dok a:hover{background:#FFFFFF24}
+.dok a svg{flex:none;width:22px;height:22px;color:#F0CB93}
+.dok a+a,.musik{margin-top:5px}
+@keyframes muncul{from{opacity:0;transform:translateY(26px)}}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.bagian h2,.cerita h2,.panel,.alasan article,.ulasan figure,.lokasi article,.rel{animation:muncul linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}}
+@media(max-width:1040px){
+ nav,header .tombol{display:none}
+ .bungkus{padding-left:32px;padding-right:32px}
+ .pembuka,.panel,.kartu{gap:40px}.kartu{padding:40px}
+ .rel{--tepi:32px}
+ .dok{right:50%;transform:translateX(50%);width:max-content;flex-direction:row;gap:5px}.dok a+a,.musik{margin-top:0}.dok .label{display:none}
+ .isian{grid-template-columns:1fr 1fr;gap:16px 12px}.isian label:first-child{grid-column:1/-1}
+ .menu{display:block;position:relative}
+ .menu summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 18px;border-radius:22px;box-shadow:inset 0 0 0 1.5px var(--anggur);color:var(--anggur);font-weight:600;font-size:15px}
+ .menu summary::-webkit-details-marker{display:none}
+ .menu div{position:absolute;right:0;top:52px;width:230px;background:#fff;border-radius:16px;padding:10px;box-shadow:0 14px 34px #2E151933}
+ .menu div a{display:block;padding:11px 14px}
+ dl{gap:26px}
+}
+@media(min-width:1041px) and (max-width:1400px){footer .bungkus{padding-right:104px}}
+@media(max-width:820px){
+ .tab{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-22px;padding:4px 22px}.tab button{flex:none}
+ .foto{grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;margin-top:18px}
+ .foto img:not(:only-child){aspect-ratio:1.25}
+ .foto img[src*=spa]{object-position:left}.foto img[src*=potong]{object-position:75%}
+ .rel{--tepi:22px;gap:14px}.rel img{width:86%;aspect-ratio:1.45;border-radius:18px}
+ .produk{padding-bottom:64px}.produk .bagian{padding-bottom:26px}.geser{display:none}
+ .peta svg{height:400px}.peta .jauh{display:none}.peta text{font-size:20px}.peta text.nama{font-size:27px}.nama tspan{font-size:21px}
+ .bungkus{padding:0 22px}
+ header .bungkus{height:72px}
+ .pembuka{grid-template-columns:1fr;gap:34px;min-height:0;padding-top:14px}
+ .isi{font-size:17px;margin:18px 0 24px}
+ .aksi{gap:16px}
+ .pembuka{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .pembuka>div:first-child{display:contents}
+ .gambar{align-self:center;width:280px;margin-top:26px}
+ dl{order:1;margin-top:36px;padding-top:20px;gap:16px;justify-content:space-between}
+ dt{font-size:20px} dd{font-size:13.5px}
+ .pembuka{padding-bottom:40px}
+ .bagian{padding-top:64px;padding-bottom:64px}
+ .panel,.cerita .bungkus,.alasan>div,.ulasan .bagian>div,.tanya .bagian{grid-template-columns:1fr;gap:28px}
+ .reservasi{padding-bottom:64px}.kartu{grid-template-columns:1fr;gap:24px;padding:30px 22px}.isian select,.isian input{padding:0 10px;font-size:16px}.kartu .tombol{width:100%;padding:0 14px}
+ .pesan .tombol{flex:1;padding:0 12px}
+ .panel{margin-top:28px;padding-top:28px;gap:18px}
+ .tab{gap:8px}.tab button{padding:0 16px;font-size:15px}
+ .harga li{font-size:17px}table{font-size:15.5px}thead th{font-size:13px}
+ .cerita .bungkus{padding-top:64px;padding-bottom:64px}
+ .galeri{padding-top:0}.galeri>div{grid-template-columns:1fr 1fr;gap:16px}
+ .lokasi article{padding:26px 22px}.lokasi .tombol{width:100%;margin-top:24px;padding:0 14px}.lokasi .tautan{display:inline-block;margin:18px 0 0}
+ footer .bungkus{flex-wrap:wrap;gap:20px;padding-bottom:120px}footer .merek{width:100%}
+}
+@media(max-width:350px){table{font-size:13px}thead th{font-size:12px}dl{gap:10px}dt{font-size:17px}dd{font-size:12.500px}.isian{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.label,.busur,.titik{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8.2 8.2 0 1 1 8.300 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.200 8.300c-.5 3 3 6.600 6.200 6.400l.6-1.700-2-1-1 1c-1-.4-1.800-1.200-2.200-2.200l1-1-.9-2z" fill="currentColor"/></symbol><symbol id="pin" viewBox="0 0 24 24"><path d="M12 21.500c4.600-4.900 7-8.500 7-11.700a7 7 0 1 0-14 0c0 3.200 2.400 6.800 7 11.700z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.800" r="2.500" fill="currentColor"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5.200"/><circle cx="12" cy="12" r="4.200"/></g><circle cx="17.200" cy="6.800" r="1.200" fill="currentColor"/></symbol>
+<symbol id="tt" viewBox="0 0 24 24"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+<symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 13.500h2.500l1-4H14v-2c0-1.030 0-2 2-2h1.500V2.140c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.700v2.800H7v4h3V22h4z"/></symbol></svg>
+<header><div class="bungkus">
+ <a class="merek" href="#">HERMIN<small>Salon, Spa &amp; Refleksiologi</small></a>
+ <nav aria-label="Utama"><a href="#layanan">Layanan &amp; Harga</a><a href="#ulasan">Ulasan</a><a href="#cerita">Cerita Kami</a><a href="#lokasi">Lokasi</a></nav>
+ <a class="tombol" href="#reservasi">Reservasi</a>
+ <details class="menu"><summary>Menu</summary><div><a href="#reservasi">Reservasi</a><a href="#layanan">Layanan &amp; Harga</a><a href="#ulasan">Ulasan</a><a href="#cerita">Cerita Kami</a><a href="#tanya">Tanya Jawab</a><a href="#lokasi">Lokasi</a></div></details>
+</div></header>
+<main>
+<div class="bungkus pembuka">
+ <div>
+  <h1>Dirawat dengan Hati, <em>Dipercaya Tiga Generasi.</em></h1>
+  <p class="isi">Facial, spa, pijat, dan perawatan rambut dalam satu tempat di Makassar. Atur jadwal Anda lewat WhatsApp.</p>
+  <div class="aksi">
+   <a class="tombol" href="https://wa.me/6282187506859?text=Halo%20Hermin%20Salon%2C%20saya%20ingin%20reservasi%20di%20cabang%20Ali%20Malaka." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Reservasi via WhatsApp</a>
+   <a class="tautan" href="#layanan">Lihat Layanan &amp; Harga</a>
+  </div>
+  <dl><div><dt>Sejak 1989</dt><dd>merawat pelanggan</dd></div><div><dt>Ali Malaka</dt><dd>pusat Kota Makassar</dd></div><div><dt>Setiap Hari</dt><dd>09.30–18.00</dd><dd class="status" hidden></dd></div></dl>
+ </div>
+ <div class="gambar"><svg id="seni" viewBox="0 0 520 640" role="img" aria-label="Ilustrasi rambut bergelombang dengan bunga kamboja"></svg></div>
+</div>
+
+<section id="layanan" class="bungkus bagian">
+ <h2>Layanan &amp; Harga</h2>
+ <div class="tab" hidden><button type="button" data-p="wajah">Facial</button><button type="button" data-p="spa">Spa &amp; Pijat</button><button type="button" data-p="rambut">Rambut</button><button type="button" data-p="potong">Potong &amp; Barber</button></div>
+ <section class="panel" id="p-wajah" aria-labelledby="j-wajah"><div><h3 id="j-wajah">Facial</h3><p>Perawatan wajah adalah awal mula Hermin pada 1989. Belum yakin cocok yang mana? Ceritakan kondisi kulit Anda saat reservasi.</p><div class="foto"><img src="aset/layanan-facial.jpg" alt="Ilustrasi perawatan masker wajah" width="800" height="500" loading="lazy"></div></div><div><ul class="harga"><li><span>Facial Tulip</span><i></i><b>Rp350.000</b></li><li><span>Facial CP<small>chemical peel</small></span><i></i><b>Rp300.000</b></li><li><span>Facial Collagen</span><i></i><b>Rp250.000</b></li><li><span>Facial Whitening</span><i></i><b>Rp225.000</b></li><li><span>Facial Osaka Acne</span><i></i><b>Rp225.000</b></li><li><span>Facial Osaka 2</span><i></i><b>Rp200.000</b></li></ul><div class="pesan"><a class="tombol" href="https://wa.me/6282187506859?text=Halo%20Hermin%20Salon%2C%20saya%20ingin%20reservasi%20facial%20di%20cabang%20Ali%20Malaka." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Reservasi Facial</a></div></div></section>
+ <section class="panel" id="p-spa" aria-labelledby="j-spa"><div><h3 id="j-spa">Spa &amp; Pijat</h3><p>Luangkan satu jam atau lebih untuk melepas penat, lalu lanjutkan dengan lulur bila sempat.</p><div class="foto"><img src="aset/layanan-spa.jpg" alt="Ilustrasi pijat punggung" width="800" height="500" loading="lazy"><img src="aset/layanan-refleksi.jpg" alt="Ilustrasi pijat refleksi kaki" width="800" height="500" loading="lazy"></div></div><div><ul class="harga"><li><span>Pijat tradisional<small>60 menit</small></span><i></i><b>Rp185.000</b></li><li><span>Pijat tradisional<small>90 menit</small></span><i></i><b>Rp225.000</b></li><li><span>Pijat tradisional<small>2 jam</small></span><i></i><b>Rp265.000</b></li><li><span>Lulur kopi</span><i></i><b>Rp95.000</b></li><li><span>Lulur bengkuang</span><i></i><b>Rp85.000</b></li><li><span>Spa hot stone<small>pijat 1 jam + batu hangat 30 menit</small></span><i></i><b>Tanyakan</b></li><li><span>Refleksiologi</span><i></i><b>Tanyakan</b></li></ul><div class="pesan"><a class="tombol" href="https://wa.me/6282187506859?text=Halo%20Hermin%20Salon%2C%20saya%20ingin%20reservasi%20spa%20dan%20pijat%20di%20cabang%20Ali%20Malaka." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Reservasi Spa &amp; Pijat</a></div></div></section>
+ <section class="panel" id="p-rambut" aria-labelledby="j-rambut"><div><h3 id="j-rambut">Perawatan Rambut</h3><p>Harga pewarnaan, tutup uban, dan smoothing mengikuti panjang rambut.</p><div class="foto"><img src="aset/layanan-rambut.jpg" alt="Ilustrasi perawatan rambut" width="800" height="500" loading="lazy"></div></div><div><table><thead><tr><td></td><th scope="col">Pendek</th><th scope="col">Sebahu</th><th scope="col">Sepunggung</th></tr></thead><tbody><tr><th scope="row">Pewarnaan</th><td>Rp150.000</td><td>Rp225.000</td><td>Rp350.000</td></tr><tr><th scope="row">Tutup uban</th><td>Rp125.000</td><td>Rp175.000</td><td>Rp250.000</td></tr><tr><th scope="row">Smoothing</th><td>Rp185.000</td><td>Rp225.000</td><td>Rp350.000</td></tr></tbody></table><ul class="harga"><li><span>Hair spa / creambath<small>termasuk blow</small></span><i></i><b>Rp85.000</b></li></ul><div class="pesan"><a class="tombol" href="https://wa.me/6282187506859?text=Halo%20Hermin%20Salon%2C%20saya%20ingin%20reservasi%20perawatan%20rambut%20di%20cabang%20Ali%20Malaka." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Reservasi Perawatan Rambut</a></div></div></section>
+ <section class="panel" id="p-potong" aria-labelledby="j-potong"><div><h3 id="j-potong">Potong &amp; Barber</h3><p>Untuk wanita dan pria.</p><div class="foto"><img src="aset/layanan-potong.jpg" alt="Ilustrasi potong rambut wanita" width="800" height="500" loading="lazy"><img src="aset/layanan-barber.jpg" alt="Ilustrasi potong rambut pria" width="800" height="500" loading="lazy"></div></div><div><ul class="harga"><li><span>Potong rambut wanita</span><i></i><b>Rp100.000</b></li><li><span>Barber<small>potong rambut pria</small></span><i></i><b>Rp50.000</b></li><li><span>Cuci blow</span><i></i><b>Tanyakan</b></li></ul><div class="pesan"><a class="tombol" href="https://wa.me/6282187506859?text=Halo%20Hermin%20Salon%2C%20saya%20ingin%20reservasi%20potong%20rambut%20di%20cabang%20Ali%20Malaka." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Reservasi Potong &amp; Barber</a></div></div></section>
+</section>
+
+<section id="reservasi" class="bungkus reservasi"><div class="kartu">
+ <div><h2>Reservasi Cepat</h2><p>Pilih layanan, hari, dan jam. Pesannya tersusun otomatis, Anda tinggal mengirimnya lewat WhatsApp.</p></div>
+ <div>
+  <div class="isian" hidden>
+   <label>Layanan<select id="r-layanan"></select></label>
+   <label>Hari<input type="date" id="r-hari"></label>
+   <label>Jam (WITA)<select id="r-jam"></select></label>
+   <p class="balon" aria-live="polite"></p>
+  </div>
+  <a class="tombol" id="r-kirim" href="https://wa.me/6282187506859?text=Halo%20Hermin%20Salon%2C%20saya%20ingin%20reservasi%20di%20cabang%20Ali%20Malaka." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Kirim lewat WhatsApp</a>
+  <p class="catatan">Salon akan membalas untuk memastikan jadwalnya.</p>
+ </div>
+</div></section>
+
+<section id="ulasan" class="ulasan"><div class="bungkus bagian">
+ <h2>Kata Pelanggan di Google</h2>
+ <div><figure><div class="bintang" role="img" aria-label="5 dari 5 bintang">★★★★★</div><blockquote>Pelayanannya sangat ramah, hasilnya memuadkan dengan harga yang terjangkau</blockquote><figcaption>Dina B., Agustus 2023</figcaption></figure><figure><div class="bintang" role="img" aria-label="5 dari 5 bintang">★★★★★</div><blockquote>Pelayanannya sangat bagus, dan hasilnya sangat memuaskan</blockquote><figcaption>Yohana A., perawatan jerawat</figcaption></figure><figure><div class="bintang" role="img" aria-label="5 dari 5 bintang">★★★★★</div><blockquote>Pelayanannya bagus</blockquote><figcaption>Muh R., November 2025</figcaption></figure></div>
+ <a class="tautan" href="https://www.google.com/maps/search/?api=1&amp;query=Hermin%20Salon%20Makassar" target="_blank" rel="noopener">Baca Ulasan Lain di Google</a>
+</div></section>
+
+<section id="cerita" class="cerita"><div class="bungkus">
+ <p class="tahun" aria-hidden="true">1989</p>
+ <div><h2>Berawal dari Satu Perawatan Wajah</h2>
+ <p>Ibu Hermin membuka salon ini pada 1989 dengan satu keahlian: merawat wajah. Pelanggan datang kembali, lalu mengajak anak dan cucunya.</p>
+ <p>Kini salon dikelola oleh putrinya. Layanannya bertambah menjadi spa, pijat, dan perawatan rambut, dengan harga yang tetap terjangkau.</p></div>
+</div></section>
+
+<section class="bungkus bagian alasan">
+ <h2>Mengapa Pelanggan Kembali</h2>
+ <div><article><h3>Pengalaman Lebih dari 35 Tahun</h3><p>Melayani Makassar sejak 1989, dari ibu, anak, sampai cucu.</p></article><article><h3>Satu Tempat untuk Semua</h3><p>Wajah, tubuh, dan rambut bisa dirawat dalam satu kunjungan.</p></article><article><h3>Harga Terlihat Sejak Awal</h3><p>Anda bisa memilih layanan sesuai anggaran sebelum datang.</p></article></div>
+</section>
+
+<section hidden id="galeri" class="bungkus bagian galeri">
+ <h2>Suasana Salon</h2>
+ <div><figure>Foto asli:<br>ruang perawatan</figure><figure>Foto asli:<br>area rambut</figure><figure>Foto asli:<br>ruang spa</figure><figure>Foto asli:<br>tampak depan</figure></div>
+</section>
+
+<section id="tanya" class="tanya"><div class="bungkus bagian">
+ <h2>Pertanyaan yang Sering Diajukan</h2>
+ <div><details open><summary>Bagaimana Cara Reservasi?</summary><p>Pilih layanan, hari, dan jam di bagian Reservasi Cepat, lalu kirim pesannya lewat WhatsApp. Jadwal berlaku setelah salon membalas pesan Anda.</p></details>
+ <details><summary>Kapan Salon Buka?</summary><p>Salon buka setiap hari, pukul 09.30–18.00.</p></details>
+ <details><summary>Mengapa Harga Perawatan Rambut Berbeda-beda?</summary><p>Harga pewarnaan, tutup uban, dan smoothing mengikuti panjang rambut: pendek, sebahu, atau sepunggung.</p></details>
+  </div>
+</div></section>
+
+<section id="lokasi" class="bungkus bagian lokasi">
+ <h2>Temukan Kami di Makassar</h2>
+ <p class="antar">Salon kami berada di Jl. Ali Malaka, pusat Kota Makassar, di antara Jl. Daeng Tompo dan Jl. Sultan Hasanuddin. Ketuk pin di peta untuk membuka petunjuk arah.</p>
+ <div class="peta"><svg viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Peta jalan di sekitar Hermin Salon, Jl. Ali Malaka, di antara Jl. Daeng Tompo dan Jl. Sultan Hasanuddin, Makassar"><rect width="1200" height="640" class="tanah"/><path class="rumah" d="M551 106L586 96L599 132L588 136L579 131L557 130ZM1074 313L1101 306L1114 360L1090 366ZM937 209L957 202L961 212L985 203L994 229L951 246ZM1062 146L1083 144L1099 143L1107 174L1090 177L1069 180ZM1001 369L1022 366L1044 359L1049 383L1030 388L1007 393ZM1198 452L1216 511L1241 507L1239 491L1233 491L1223 457L1229 455L1227 446ZM1078 378L1096 373L1101 388L1135 379L1148 433L1115 443L1121 468L1100 473ZM831 237L822 240L827 255L856 246L869 242L865 231L861 220L841 227L843 233ZM1195 306L1207 356L1213 354L1217 369L1257 360L1249 330L1238 332L1234 316L1243 313L1238 296L1227 295L1193 301ZM1187 253L1195 292L1230 286L1223 250ZM1175 579L1184 626L1200 622L1216 619L1207 573L1192 576ZM1036 447L1065 443L1076 438L1088 476L1077 478L1048 483ZM1086 79L1092 109L1098 108L1099 115L1124 111L1117 74ZM357 -17L359 -9L365 -3L360 -1L364 14L412 1L415 -3L410 -20L428 -27L429 -33L423 -33L420 -42L397 -35L396 -29L380 -24L378 -32L359 -25ZM457 18L456 14L451 15L449 7L455 5L452 -5L440 -3L438 -9L444 -11L441 -19L435 -17L432 -24L442 -25L443 -20L448 -19L446 -26L450 -28L453 -21L470 -28L483 8ZM513 112L540 104L543 115L515 122ZM944 2L952 1L958 35L948 36ZM-7 -28L1 9L23 4L15 -31ZM41 1L42 10L53 10L52 0ZM28 -12L31 1L50 -1L48 -14ZM199 18L213 15L219 40L205 43ZM74 -4L84 -7L88 12L79 14ZM156 3L158 17L172 14L169 0ZM492 5L498 21L516 14L510 -2ZM75 18L77 31L87 30L84 17ZM702 56L723 48L746 108L726 115ZM403 124L407 141L449 132L443 114ZM857 -12L888 -16L890 3L859 7ZM51 12L52 21L58 21L55 11ZM18 17L20 26L25 26L23 16ZM535 147L542 145L549 174L541 175ZM86 18L88 30L98 29L94 16ZM860 8L890 3L891 15L862 19ZM933 8L943 8L946 36L937 37ZM171 -4L180 -6L183 12L175 14ZM-1 84L13 83L10 59L-4 61ZM514 -1L519 12L532 7L526 -6ZM899 12L904 41L920 40L916 11ZM59 34L74 32L75 45L63 46ZM30 64L31 69L24 70L26 81L64 73L63 68L53 70L40 73L38 63L34 64ZM126 -84L145 -89L167 -2L148 4ZM461 107L500 97L511 140L473 149ZM501 145L507 165L518 164L512 143ZM199 18L194 19L195 23L189 24L194 45L205 43ZM54 0L67 -3L71 16L59 19ZM183 -7L190 -8L194 13L187 14ZM1006 -8L1013 30L1045 25L1041 -13ZM80 33L80 41L97 39L96 31ZM666 110L712 92L715 102L671 120ZM33 15L35 25L40 24L38 14ZM955 1L963 0L969 34L959 35ZM114 14L115 20L130 17L129 11ZM38 45L39 53L59 49L59 42ZM508 95L522 91L522 92L526 106L512 111ZM979 23L976 5L1007 2L1011 31L973 36L971 24ZM386 42L419 32L424 49L391 57ZM744 40L756 37L762 50L776 44L789 77L765 86ZM153 31L154 36L155 40L161 39L164 51L172 49L167 27L166 22L158 24L159 29ZM370 20L421 5L425 16L414 18L417 30L376 43ZM413 -18L430 -23L433 -15L440 -17L441 -13L435 -11L438 -2L430 0L428 -7L417 -6ZM-1 13L14 10L18 27L3 29ZM917 10L921 40L936 37L933 11ZM16 7L39 2L39 12L17 14ZM433 30L442 57L492 42L481 14ZM96 18L109 15L114 36L101 38ZM26 16L27 26L33 25L31 15ZM543 86L560 81L566 99L548 105ZM474 150L498 144L509 184L483 190ZM565 143L566 149L602 141L600 134ZM405 165L470 149L479 188L416 199ZM20 57L32 55L34 64L30 64L22 66ZM103 40L107 63L140 56L137 35ZM-3 32L-1 51L12 50L10 31ZM967 8L975 8L977 22L969 23ZM167 27L177 25L178 26L182 48L172 50L172 49ZM560 81L580 76L585 93L566 99ZM32 32L52 29L55 41L34 43ZM112 5L144 -4L145 3L114 12ZM258 23L305 14L299 -13L252 -3ZM527 157L531 178L539 176L535 155ZM-16 16L-4 14L1 29L-11 33ZM194 45L182 48L178 26L189 24ZM133 11L136 25L154 22L150 7ZM41 14L42 24L52 22L49 12ZM192 -9L202 -11L207 10L197 12ZM652 76L694 57L709 90L665 108ZM522 92L540 88L541 93L536 95L538 102L528 106ZM396 103L446 90L452 108L401 121ZM517 125L543 117L546 125L537 127L542 137L521 141ZM720 -10L723 5L771 -8L764 -28L727 -18L728 -13ZM1045 17L1066 16L1064 -4L1080 -6L1078 -24L1058 -21L1043 -20ZM716 19L749 10L776 1L783 24L757 32L736 40L731 27L720 30ZM139 39L142 55L164 51L161 39L155 40L154 36ZM387 85L427 75L431 88L392 99ZM383 66L424 54L427 67L387 79ZM993 196L1002 230L1037 221L1032 201L1022 203L1017 182L1001 186L994 159L984 162L986 169L992 191ZM801 283L764 293L769 315L807 306ZM924 468L934 497L975 486L967 457ZM930 192L936 208L958 200L952 184ZM1133 356L1144 393L1162 390L1154 348ZM814 285L818 300L840 296L837 280ZM1011 400L1016 419L1068 407L1062 388ZM1169 88L1171 99L1199 93L1195 81ZM1102 623L1108 643L1151 630L1145 612ZM695 162L706 186L750 172L739 144ZM713 190L721 207L746 198L742 182ZM807 125L816 146L840 136L831 115ZM748 179L754 194L772 188L766 173ZM1026 151L1033 184L1068 180L1061 149ZM1173 393L1175 405L1198 403L1196 389ZM837 494L841 508L897 489L893 475ZM743 271L749 299L827 281L817 238ZM1073 183L1100 179L1108 207L1082 212ZM976 311L987 367L1011 362L998 308ZM914 152L924 176L949 166L939 142ZM787 363L794 385L834 373L827 351ZM748 220L752 236L776 228L772 213ZM776 185L779 194L806 185L803 176L780 184ZM1154 46L1184 38L1195 81L1169 88L1166 89ZM903 443L911 472L924 468L967 457L957 427ZM721 207L726 224L748 219L762 215L758 197ZM739 144L799 121L810 150L802 153L750 172ZM923 647L943 701L1012 681L1037 674L1016 616ZM807 187L810 197L815 209L851 197L844 174L832 178ZM1114 283L1129 344L1156 338L1142 276ZM802 155L806 168L827 162L831 177L843 174L834 144ZM1058 79L1078 77L1081 102L1050 105L1048 93L1057 90ZM781 199L785 207L788 214L809 205L805 197L802 190ZM821 214L824 225L828 236L842 231L838 220L847 217L844 207ZM952 139L962 161L954 164L961 179L974 173L984 168L978 156L967 132ZM736 244L743 263L808 240L805 233L810 231L805 218L776 229L753 237ZM1190 42L1202 39L1212 36L1218 59L1211 61L1203 63L1207 80L1201 82ZM895 98L890 108L906 118L913 142L942 132L939 120L956 111L948 86L906 100ZM1165 369L1169 393L1194 387L1190 366ZM1039 421L1042 437L1085 429L1079 409ZM892 494L900 517L923 508L916 485ZM1160 642L1169 676L1182 674L1178 638L1170 640ZM843 446L847 457L865 451L881 446L877 435L861 440ZM1165 429L1190 423L1211 517L1198 520L1190 490L1172 494L1161 458L1173 452ZM1116 607L1119 617L1154 608L1160 642L1170 640L1178 638L1170 594L1149 599ZM1046 367L1049 383L1074 377L1071 361ZM228 552L237 551L238 561L229 562ZM411 512L401 473L429 466L439 505L431 507ZM390 476L364 481L357 439L382 435ZM381 428L406 423L408 431L414 470L390 476L382 435ZM368 501L383 498L406 493L401 473L390 476L369 481L365 483ZM392 525L412 522L415 553L399 559ZM383 498L387 519L411 512L407 493ZM387 631L399 629L407 660L402 661L397 650L395 651ZM375 633L387 631L395 651L382 656L379 642ZM336 615L339 615L360 611L358 594L335 599ZM345 628L348 639L365 633L362 625ZM339 615L360 611L362 625L345 628L341 628L336 615ZM337 582L358 578L360 594L358 594L335 599L337 589L336 581ZM318 602L317 587L320 584L336 581L337 589L335 599ZM318 623L318 602L335 599L336 615L324 619ZM356 567L384 563L387 590L360 594L358 578ZM324 539L331 573L315 576L309 542ZM349 534L356 567L331 573L324 539ZM371 530L378 563L356 567L349 534ZM371 530L392 525L399 559L378 563ZM473 636L513 626L518 646L505 649L487 654L478 656L475 647ZM404 634L467 613L475 647L414 663ZM507 603L513 626L473 636L467 613ZM460 589L501 579L507 603L467 613ZM455 567L495 557L501 579L460 589ZM307 560L311 559L316 578L309 582L305 582L303 572L301 562ZM316 536L347 527L348 521L344 506L317 512L318 521L314 522ZM300 518L317 512L318 521L314 522L316 536L303 538L300 522ZM157 653L158 653L209 639L205 623L164 632L167 644L156 648ZM282 505L291 502L288 497L284 483L277 484ZM274 508L282 505L277 484L268 486ZM252 491L256 490L258 497L266 495L269 510L256 514ZM253 466L260 465L264 486L268 486L274 508L269 510L266 495L258 497L256 490L258 489ZM353 649L379 642L375 633L351 641ZM244 497L246 494L246 492L252 491L256 514L249 516ZM236 498L240 519L249 516L244 497ZM152 537L162 535L160 528L181 524L178 507L156 512L145 515ZM145 539L152 537L145 515L139 516ZM157 582L175 578L179 572L174 555L162 559L161 559L151 560ZM138 586L157 582L151 560L131 567ZM221 525L215 517L201 505L214 501L231 497L235 520L222 527ZM197 527L212 523L219 530L222 537L204 543ZM224 564L239 561L241 572L242 580L228 583ZM162 586L147 591L151 608L162 605L167 604ZM180 590L195 589L197 603L193 604L192 604L191 599L181 602ZM167 604L162 586L178 581L180 590L182 601L181 602L173 603ZM161 605L151 608L153 619L156 630L166 628ZM173 603L167 604L162 605L161 605L166 628L178 626ZM311 617L315 634L297 637L280 641L280 639L260 643L242 647L227 650L216 653L210 622L262 610L283 602L293 599L298 619ZM293 599L298 619L311 617L314 616L311 595ZM199 556L204 565L227 560L224 547ZM194 547L199 556L224 547L222 537L204 543ZM177 554L182 570L201 564L192 548L187 550L187 551ZM183 531L197 527L204 543L194 547L192 548L187 550ZM177 554L187 551L187 550L183 531L174 532L172 536ZM162 559L174 555L177 554L172 536L155 540L161 559ZM151 560L161 559L155 540L145 542ZM285 508L297 506L300 518L300 522L290 524ZM276 512L285 508L290 524L281 525ZM261 529L257 518L276 512L281 525ZM324 619L318 623L318 635L322 645L332 642ZM264 545L261 529L281 525L290 524L300 522L303 538ZM235 538L232 524L253 521L255 535ZM237 551L235 538L255 535L258 534L260 547ZM264 556L239 561L237 551L260 547ZM240 570L239 561L264 556L266 566ZM267 575L257 577L242 580L241 572L240 570L266 566ZM200 588L196 569L224 564L228 583ZM215 586L224 584L228 610L228 611L219 613L217 600ZM291 548L305 546L307 560L302 562L294 563ZM264 545L303 538L305 546L265 553ZM269 558L268 552L291 548L292 554ZM271 568L269 558L292 554L294 563ZM273 578L271 568L294 563L301 562L303 572ZM275 588L273 578L303 572L305 582ZM296 585L298 595L277 599L275 588ZM311 590L298 593L296 585L305 582L309 582ZM324 619L336 615L341 628L344 638L332 642ZM241 580L246 606L228 610L223 584L228 583ZM301 656L297 637L315 634L319 652ZM284 660L280 641L297 637L301 656ZM265 664L260 643L280 639L280 641L284 660ZM89 530L139 516L145 539L95 552ZM117 552L145 542L151 560L123 569ZM106 575L100 558L117 552L123 569ZM106 575L123 569L131 567L138 586L113 595ZM130 644L164 632L167 644L134 655ZM120 607L118 598L147 591L149 600ZM122 615L120 607L149 600L151 608ZM124 626L122 615L151 608L153 619ZM173 603L181 602L182 601L191 599L192 604L196 622L178 626ZM207 587L209 601L197 603L195 589L200 588ZM217 600L209 601L207 587L215 586ZM193 604L197 603L209 601L217 600L219 613L219 616L196 620ZM257 577L267 575L272 601L262 603ZM257 577L262 603L246 606L245 606L241 580L242 580ZM276 453L301 447L302 451L312 491L297 495L288 497ZM259 457L276 453L284 483L277 484L268 486L264 486L260 465ZM85 517L128 505L132 518L131 518L89 530ZM116 489L121 506L85 517L80 500ZM149 484L156 512L145 515L139 516L131 518L128 505L125 490ZM158 482L165 510L156 512L149 484ZM178 507L165 510L158 482L171 479ZM191 503L178 507L170 480L183 477ZM192 474L200 501L191 503L183 477ZM205 470L214 501L201 505L200 501L192 474ZM222 466L231 497L214 501L205 470ZM232 462L241 494L231 497L222 466ZM251 459L253 466L258 489L256 490L252 491L246 492L244 492L238 462ZM0 342L5 355L-23 365L-28 352ZM-2 322L5 340L0 342L-24 350L-25 347L-31 331ZM-15 384L-21 368L7 358L13 374ZM-17 413L-42 424L-47 412L18 388L22 395L-18 410ZM-16 417L-9 431L6 426L4 421L0 411ZM24 402L-16 417L-18 410L22 395ZM28 412L4 421L0 411L24 402ZM28 412L30 418L30 418L6 426L4 421ZM18 388L-47 412L-48 409L-52 397L-29 389L-15 384L13 374ZM36 434L-12 451L-18 435L6 426L30 418ZM4 494L-25 505L-28 507L-34 492L-3 476ZM4 494L8 508L-20 518L-25 505ZM42 520L61 512L65 515L71 536L48 542ZM32 531L30 525L42 520L48 542L48 544L37 548ZM45 648L51 656L77 644L74 634ZM41 639L45 648L74 634L70 624L68 625ZM16 591L36 630L46 623L43 614L39 604L57 597L54 588L50 576ZM10 579L44 567L44 568L47 567L50 576L16 591ZM16 537L32 531L44 567L28 573ZM-2 543L16 537L28 573L10 579ZM46 623L36 630L41 639L68 625L65 617ZM83 565L50 576L47 567L80 557ZM74 545L78 557L44 568L40 556ZM71 536L74 545L40 556L37 548L48 544ZM106 634L110 644L81 654L77 644ZM103 624L106 634L77 644L74 634ZM99 614L103 624L74 634L70 624ZM96 606L99 614L70 624L68 625L65 617ZM93 597L96 606L65 617L46 623L43 614ZM90 587L93 597L43 614L39 604ZM87 578L90 587L57 597L54 588ZM83 565L87 578L54 588L50 576ZM483 325L517 316L555 307L569 305L563 281L475 301ZM474 276L475 301L563 281L558 257L554 258ZM645 290L636 241L582 253L558 257L563 281L569 305L578 305L595 301L606 299ZM595 301L606 299L645 290L665 285L665 296L637 303L618 308L620 313L599 318ZM653 221L600 232L598 222L651 210ZM579 237L600 232L653 221L657 237L636 241L582 253ZM585 202L595 201L600 232L590 234ZM573 204L585 202L590 234L579 237ZM570 255L562 206L573 204L579 237L582 253ZM554 258L558 257L570 255L562 206L561 200L542 205L543 213L550 237ZM466 252L461 226L483 224L484 248ZM646 341L637 303L665 296L675 333ZM628 345L618 308L637 303L646 341ZM608 350L599 318L620 313L628 345ZM591 355L578 305L595 301L599 318L608 350ZM568 360L555 307L569 305L578 305L591 355ZM519 321L556 311L568 360L531 370ZM517 316L519 321L531 370L496 378L483 325ZM530 215L542 212L543 213L550 236L532 240ZM518 217L530 215L532 240L521 243ZM506 219L508 245L521 243L518 217ZM494 221L506 219L508 245L496 248ZM484 251L496 248L494 221L483 224L484 248ZM164 348L174 346L171 317L172 308L160 309ZM171 317L174 346L187 345L182 317ZM182 317L171 317L172 308L171 303L192 299L194 310L195 315ZM187 345L182 317L195 315L198 342L197 344ZM22 277L35 276L35 278L38 297L30 298L29 293L24 294ZM9 297L6 282L10 278L22 277L24 294ZM9 297L17 325L40 319L38 297L30 298L29 293L24 294ZM98 328L97 315L109 314L112 339L99 341ZM200 325L201 342L219 337L215 322ZM212 311L215 322L200 325L198 312ZM234 311L238 323L265 313L261 298ZM235 324L238 323L265 313L272 311L275 328L254 332L238 337ZM229 286L221 288L222 291L196 298L198 312L212 311L233 309L231 293ZM232 252L241 251L239 260L245 291L231 293L229 286L224 270L233 269ZM269 287L245 291L239 260L265 257ZM224 270L233 269L232 252L223 253L224 262ZM216 263L213 255L223 253L224 262L224 270L217 271L216 264ZM216 264L217 271L221 288L222 291L196 298L191 270L190 258L207 256L208 266ZM158 297L173 296L170 285L175 284L176 291L192 288L192 299L171 303L172 308L160 309ZM143 270L143 266L152 266L152 290L157 289L158 297L160 309L153 311L150 311L149 301L143 301ZM104 267L118 265L118 273L118 303L114 304L108 306ZM118 303L118 273L125 273L126 303ZM114 304L117 325L128 324L132 322L132 313L150 311L149 301L143 301L143 270L125 270L125 273L126 303L118 303ZM138 370L136 356L152 353L155 376L147 377L145 374L143 375L142 369ZM121 375L124 387L144 382L143 375L142 369L138 370ZM107 378L118 375L120 389L112 391ZM118 407L125 405L120 389L112 391ZM176 407L172 395L171 396L155 401L154 401L157 412ZM178 415L176 407L157 412L159 422ZM159 422L178 415L182 431L176 432L168 434L162 435L161 427ZM171 257L187 255L192 288L176 291ZM160 259L171 257L175 284L170 285L164 286ZM233 317L235 324L238 337L221 342L219 337L215 322ZM153 349L164 348L160 309L153 311ZM128 331L128 324L132 322L132 313L150 311L153 311L153 328ZM128 331L129 351L153 349L153 328ZM65 355L55 320L67 318L76 355L71 357L66 357ZM79 332L76 315L67 318L76 355L81 353ZM81 353L79 332L98 328L99 341L100 358L91 361L84 363ZM69 387L80 385L71 357L66 357L67 363L71 376L66 378ZM53 424L58 434L88 425L84 413ZM78 399L50 410L46 401L75 390ZM81 406L52 417L49 410L50 410L78 399ZM84 413L53 424L51 418L52 417L81 406ZM102 420L88 425L88 425L84 413L81 406L78 399L75 390L89 385ZM32 365L29 357L54 351L56 358ZM34 373L32 365L56 358L65 355L66 357L67 363ZM38 386L34 373L67 363L71 376ZM41 396L38 386L66 378L69 387ZM90 382L80 385L71 357L76 355L81 353ZM97 379L90 382L84 363L91 361ZM100 358L107 376L97 379L91 361ZM117 374L107 377L107 376L100 358L111 354ZM289 267L304 264L314 303L293 306ZM293 306L314 303L304 264L299 243L315 242L314 246L331 316L319 319L300 323L300 311L293 312ZM265 257L269 287L272 311L275 328L300 323L300 311L293 312L293 306L289 267L288 250ZM220 345L238 339L244 352L246 363L225 370L223 356ZM202 363L200 346L218 341L220 345L223 356ZM205 374L202 363L223 356L225 370ZM213 401L205 374L225 370L233 394ZM152 353L171 350L175 375L167 378L166 380L155 384L155 376ZM88 438L85 429L108 423L120 469L108 471L97 436ZM67 463L62 446L88 438L97 436L108 471L96 474L89 456ZM67 463L89 456L96 474L74 481ZM176 432L182 431L184 431L189 453L181 455ZM168 434L176 432L181 455L173 457ZM162 435L168 434L173 457L167 458ZM155 437L162 435L167 458L160 460ZM148 438L155 437L160 460L153 461ZM142 440L148 438L153 461L147 463ZM135 441L142 440L147 463L140 464ZM134 434L161 427L161 435L135 441ZM133 466L127 442L134 440L140 464ZM115 421L121 419L127 442L133 466L127 467ZM120 469L108 423L115 421L127 467ZM27 351L56 343L58 350L28 357ZM54 336L56 343L27 351L25 344ZM20 336L52 327L54 336L25 344L22 344ZM18 329L51 321L52 327L20 336ZM55 276L59 313L39 315L38 297L35 278ZM92 268L104 267L108 306L96 307ZM61 274L64 307L57 307L55 276L55 274ZM84 269L92 268L96 307L88 308ZM77 272L85 272L87 305L80 305ZM69 273L77 272L80 305L71 306ZM61 274L69 273L71 306L64 307ZM177 363L175 352L197 348L199 359ZM179 377L177 363L199 359L202 373ZM112 417L98 382L107 378L112 391L118 407L120 413ZM89 385L98 382L112 417L102 420ZM130 419L126 402L152 394L154 401L157 412ZM161 427L134 434L130 419L157 412L159 422ZM155 401L150 385L155 384L166 380L171 396ZM175 392L172 382L202 373L205 383ZM211 401L181 411L175 392L205 383ZM333 242L350 312L331 316L314 246ZM342 371L350 415L340 417L335 394L331 373ZM411 332L417 354L406 358L401 335ZM415 331L417 342L424 344L454 332L463 328L462 320L453 323ZM451 314L453 323L415 331L413 322ZM386 399L393 398L384 365L388 364L387 359L377 361ZM382 340L383 344L385 352L387 359L388 364L396 362L406 358L401 335ZM322 334L319 319L343 314L346 328ZM324 341L322 334L346 328L348 336ZM326 348L324 341L348 336L350 343ZM352 351L353 359L329 364L328 357ZM326 348L350 343L352 351L328 357ZM355 351L353 344L382 337L383 344ZM357 359L355 351L383 344L385 352ZM358 366L357 359L385 352L387 359ZM358 366L377 361L386 399L387 401L368 406ZM396 362L404 395L393 398L384 365L388 364ZM379 329L409 323L411 332L401 335L382 340ZM409 299L413 318L376 326L367 308L369 307L402 300ZM422 300L419 299L417 292L454 284L457 296ZM429 366L424 344L454 332L463 328L471 368L447 373L442 360ZM434 381L441 380L447 375L447 373L442 360L429 366L430 368ZM425 369L430 368L434 381L441 380L445 396L424 400L422 389L418 372ZM396 362L404 395L422 389L418 372L425 369L420 353ZM329 364L331 374L342 371L350 415L365 411L353 359ZM259 398L262 397L267 413L279 409L280 411L293 405L279 364L260 371L254 350L244 352L247 363ZM211 401L222 437L193 447L181 411ZM233 394L244 430L222 437L211 401L213 401ZM225 370L246 363L247 363L259 398L268 427L246 435L244 430L233 394ZM356 253L406 243L410 258L412 269L415 280L417 292L419 299L409 299L402 300L369 307ZM350 312L333 242L352 237L356 253L369 307L367 308ZM409 256L406 243L404 233L432 226L437 250ZM449 261L412 269L410 258L409 256L437 250L446 248ZM415 280L412 269L449 261L451 272ZM415 280L451 272L454 284L417 292ZM423 313L422 300L457 296L459 309ZM791 617L794 637L819 632L812 609ZM716 625L721 645L725 658L768 646L766 638L771 637L768 620L749 625L746 616ZM631 525L636 546L610 553L604 531ZM692 533L636 547L631 525L687 511ZM592 428L601 477L630 473L657 466L650 419L649 417L623 422ZM550 406L586 397L592 428L601 477L630 473L639 506L574 520L571 506L566 480L560 451L554 425ZM645 393L649 417L650 419L701 411L707 410L703 379ZM642 379L699 364L703 379L645 393ZM623 422L615 384L642 379L649 417ZM584 390L615 384L623 422L592 428L586 397ZM499 437L491 400L546 389L550 406L554 425ZM504 463L499 437L554 425L560 451ZM511 492L504 463L560 451L566 480ZM516 518L511 492L566 480L571 506ZM521 542L516 518L571 506L574 520L576 530ZM529 572L524 548L574 537L580 560ZM586 586L535 597L529 572L580 560ZM614 579L586 586L575 537L604 531ZM692 533L699 559L624 577L614 579L608 553L636 547ZM699 559L692 533L689 519L729 509L739 548ZM648 607L660 604L676 669L664 672ZM707 589L708 593L716 625L721 645L673 657L659 601ZM555 627L548 593L624 577L632 611ZM593 651L558 659L551 628L555 627L586 620L589 635L605 632L609 648ZM632 611L645 664L628 668L615 615ZM661 660L645 664L632 611L648 607ZM252 104L248 104L232 107L230 94L250 91ZM248 104L252 104L257 103L260 123L251 125ZM220 159L234 156L246 230L233 232ZM188 139L189 151L204 148L209 147L207 136ZM189 125L187 127L188 139L207 136L209 147L210 151L220 148L214 119ZM315 44L334 39L336 50L345 49L349 60L309 69L308 66L311 65L311 54L316 54ZM315 44L316 54L311 54L311 65L308 66L300 67L294 38L307 35L309 43ZM346 165L356 209L387 204L375 155ZM326 140L331 168L346 165L375 155L368 129ZM309 69L349 60L358 95L317 108ZM317 108L358 95L368 129L326 140L322 141L319 119ZM331 168L346 165L356 209L341 212ZM-8 252L-13 238L28 230L30 244ZM30 244L-8 252L-1 265L32 259ZM133 141L145 137L149 157L152 165L146 167L134 169L126 171L121 172L121 172L120 168L127 166L127 164L137 161ZM127 164L137 161L133 141L125 143ZM117 145L125 143L127 164L127 166L120 168ZM78 133L51 140L47 141L48 149L80 146ZM92 130L78 133L80 146L94 144ZM107 127L92 130L94 144L107 142ZM114 126L107 127L107 142L114 142ZM124 125L135 122L137 135L124 140ZM114 126L124 125L124 140L114 142ZM176 191L153 196L152 200L153 209L159 208L164 207L163 205L171 203L178 201ZM152 200L150 195L135 198L137 203L142 202ZM99 245L140 239L135 208L117 211L102 213L96 215ZM116 200L129 196L135 198L137 203L134 203L135 208L117 211ZM102 213L117 211L116 200L100 204ZM46 209L51 208L47 184L43 184ZM30 209L28 210L15 214L11 192L27 188ZM38 210L31 212L30 209L27 188L34 185ZM34 185L43 184L46 209L38 210ZM42 227L28 230L30 244L32 259L46 256ZM54 219L41 220L42 227L46 256L59 254L58 248ZM84 208L100 204L102 213L96 215L86 216ZM54 219L53 212L84 208L86 216L80 216L62 218ZM62 218L54 219L58 248L64 248ZM126 171L121 172L125 194L131 192L130 188ZM134 169L126 171L130 188L137 185ZM137 185L130 188L131 192L132 194L149 192L151 191L148 184ZM148 184L151 191L157 192L175 189L176 189L174 178L173 170L169 171L147 177ZM146 167L152 165L149 157L166 153L167 155L170 171L169 171L147 177ZM265 89L285 85L292 118L272 122ZM142 202L148 238L140 239L135 208L134 203L137 203ZM152 200L158 236L148 238L142 202ZM159 208L165 242L159 243L158 236L153 209ZM171 203L180 240L172 242L164 207L163 205ZM174 178L173 170L173 170L207 164L210 163L211 172ZM211 172L213 182L176 189L174 178ZM254 76L282 71L285 85L265 89L257 90ZM267 43L273 72L266 74L266 73L261 45ZM274 42L280 71L273 72L267 43ZM286 70L280 71L274 42L281 41ZM294 68L288 39L294 38L300 67ZM286 70L280 40L288 39L288 39L294 68ZM282 71L286 70L294 68L300 67L308 66L309 69L317 108L319 119L293 124ZM167 155L189 151L204 148L207 164L173 170L170 171ZM134 169L146 167L147 177L148 184L137 185ZM114 173L121 172L125 194L117 195ZM106 175L114 174L117 195L117 197L109 198ZM99 174L106 173L106 175L110 196L104 197ZM88 177L99 174L104 197L92 199ZM82 178L88 177L92 199L93 203L87 205ZM76 179L82 178L87 205L80 206ZM73 207L68 180L76 179L80 206ZM107 146L117 145L120 168L121 172L114 173L111 173ZM99 146L107 145L107 146L111 173L104 174ZM92 147L99 146L104 174L97 175ZM84 149L92 147L97 175L88 177ZM81 178L77 150L84 149L88 177ZM66 150L76 148L81 178L72 180ZM66 181L60 151L66 150L72 180ZM56 182L51 157L51 152L60 151L60 151L66 181ZM48 184L43 158L51 157L56 182L55 183ZM68 180L73 207L67 208L67 208L62 181ZM55 183L56 182L62 181L67 208L60 209L60 208ZM52 210L51 208L47 184L48 184L55 183L60 208ZM123 119L136 118L130 98L119 101ZM119 121L123 119L119 101L113 102ZM100 125L119 121L113 102L96 106ZM94 126L100 125L96 106L91 107L89 107ZM85 127L94 126L89 107L80 110ZM78 131L85 127L80 110L73 111ZM63 134L78 131L73 111L68 112L60 114ZM331 212L268 224L250 135L313 123ZM253 53L261 51L266 73L258 75ZM246 55L253 53L258 75L254 76L252 77ZM238 54L245 52L246 55L252 77L254 88L247 90ZM225 57L238 54L247 90L234 93ZM213 60L225 57L234 93L222 96ZM203 63L207 61L213 60L222 96L212 99L210 91ZM187 187L195 228L184 230L178 201L176 191L175 189ZM196 185L204 226L195 228L187 187ZM205 183L214 224L204 226L196 185ZM214 181L222 222L214 224L205 183ZM62 218L80 216L82 247L64 248ZM187 118L212 112L214 119L189 125ZM185 111L210 105L212 112L187 118ZM184 106L209 99L210 105L185 111ZM182 98L210 91L212 99L209 99L184 106ZM180 91L208 84L210 91L182 98ZM179 85L207 78L208 84L180 91ZM177 79L205 72L207 78L179 85ZM203 63L205 72L177 79L175 70L178 69ZM178 69L203 63L207 61L205 54L177 59ZM11 192L27 188L34 185L32 177L9 184ZM31 169L33 177L32 177L9 184L6 177ZM36 160L38 167L31 169L6 177L4 170ZM4 170L36 160L32 153L2 162ZM-1 155L30 146L32 153L2 162ZM35 140L41 139L39 117L38 114L29 116ZM-9 152L35 140L29 116L23 117L11 120L-9 121L-22 123L-16 137L-13 145ZM-9 121L11 120L6 99L-11 104ZM56 136L63 134L60 114L56 115L55 113L52 113ZM39 117L41 139L56 136L52 113ZM-27 204L-20 222L15 214L11 192ZM-20 222L15 214L28 210L30 220L-18 232ZM-29 196L9 184L11 192L-27 204ZM-32 189L6 177L9 184L-29 196ZM-34 182L4 170L6 177L-32 189ZM-36 175L2 162L4 170L-34 182ZM-39 167L-1 155L2 162L-36 175ZM18 97L23 117L11 120L6 99ZM33 93L38 114L29 116L23 117L18 97ZM50 90L55 113L52 113L39 117L38 114L33 93ZM62 87L68 112L60 114L56 115L55 113L50 90ZM74 84L80 110L73 111L68 112L62 87ZM85 82L91 107L89 107L80 110L74 84ZM95 80L100 105L96 106L91 107L85 82ZM105 77L111 103L100 105L95 80ZM135 70L141 96L130 98L119 101L113 102L111 103L105 77ZM186 145L162 149L148 73L172 68ZM599 196L603 218L648 210L640 188ZM896 419L929 411L937 429L902 438ZM849 302L877 295L863 247L836 255ZM864 248L876 244L884 270L879 284L874 285Z"/><path class="rumah ramai" d="M471 -28L507 -41L517 -12L481 1ZM49 53L53 70L63 68L59 51ZM1000 74L1020 71L1037 67L1049 147L1031 149L1011 152ZM807 401L824 445L866 429L850 387ZM842 514L887 500L894 520L903 518L909 535L854 552ZM824 468L832 491L875 475L867 452ZM848 334L917 314L941 387L876 407ZM938 498L946 529L984 520L975 487ZM1037 191L1044 223L1078 216L1070 182ZM1008 338L1038 332L1044 354L1014 362ZM1091 588L1096 610L1147 598L1142 576ZM1117 641L1119 648L1114 649L1122 674L1137 670L1160 663L1150 632ZM959 84L968 128L982 156L1010 153L999 72ZM1091 482L1101 529L1166 515L1154 467ZM1121 57L1133 97L1163 89L1151 48ZM947 533L960 568L997 555L985 522ZM1029 295L1055 288L1063 327L1038 332ZM862 20L866 49L898 44L891 15ZM565 151L603 142L609 159L570 169ZM643 58L690 37L677 9L629 30L616 0L671 -22L668 -29L613 -6L606 -23L681 -51L719 42L648 73ZM882 557L890 590L930 580L922 547ZM408 431L406 423L419 420L420 424L420 425L464 415L474 457L480 482L483 500L488 525L493 549L495 557L455 567L387 590L384 563L399 559L415 553L412 522L430 510L431 507L439 505L429 466L414 470ZM124 626L153 619L156 630L127 637ZM312 491L302 451L335 443L345 482ZM8 508L56 493L36 434L-12 451L-6 468L-3 476L4 494ZM550 236L550 237L554 258L474 276L471 277L466 252L484 248L484 251L496 248L508 245L521 243L532 240ZM335 394L296 404L275 328L300 323L319 319L322 334L324 341L326 348L328 357L329 364L331 374ZM716 625L746 616L749 625L768 620L788 614L786 598L779 575L708 593ZM657 466L650 419L701 411L707 410L712 433L717 452L710 454ZM736 490L640 513L639 506L630 473L657 466L710 454L717 452L726 450ZM708 593L699 559L739 548L773 540L781 574L779 575ZM80 216L86 216L96 215L99 245L82 247ZM442 62L542 36L545 79L456 101Z"/><path class="gang" d="M1126 258L1104 182M495 454L483 462L480 467L490 514L500 519L510 519M517 546L522 545M218 160L229 236L231 242M522 545L621 520M317 124L335 226M1165 356L1141 255M1081 -51L1093 42M741 491L729 443L772 434M655 512L741 491L790 480M829 581L918 552L927 556L934 586L920 591L880 604L870 575L833 587M823 568L920 539L916 525M252 239L251 221L252 206L250 190L240 123M920 591L927 613"/><path class="kecil" d="M663 168L686 153L739 131L806 103L852 85M1302 211L1141 255L1126 258L938 300L846 323L737 345M1045 577L1093 562L1151 544L1212 530L1289 513M737 345L490 390L480 393L369 420L338 427L233 453L193 462L71 497L-22 530M346 18L325 22L175 55L148 60L-2 93L-69 106M-132 307L-9 276L105 261L188 246L231 242L235 241L252 239L335 226L405 215L450 207L528 194L608 181L637 175L663 168M330 -34L346 18L358 57L390 163L405 215M480 393L495 454L505 498L510 519L517 546L556 708M1322 -14L1182 21L1107 40L1093 42L957 68L889 77L871 80L852 85M556 708L845 641M450 207L456 245L468 293L471 310L481 350L490 390M338 427L369 525L311 540M369 525L411 515M856 635L927 613L1045 577M528 194L509 121"/><path class="besar" d="M856 635L844 606L833 587L829 581L827 578L823 568L790 480L772 434L737 345L724 310L711 278L696 242L677 199L663 168L636 114L612 68L570 -11L546 -58M-46 166L-23 235L-9 276L4 316L8 329L18 354L35 400L49 440L71 497L84 526L94 556L108 598L110 606L123 641L141 692M790 -55L801 -22L818 13L852 85M56 695L19 618L-22 530L-45 479M1045 577L1091 697M891 1065L845 641M845 641L834 610L827 578M1075 1070L873 665L858 639L856 635M852 85L903 211L938 300L953 336L992 432L1045 577"/><g class="panah"><path transform="translate(853 628) rotate(-113)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(743 360) rotate(-112)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(697 245) rotate(-113)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(851 85) rotate(-22)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(1187 242) rotate(165)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(1067 271) rotate(167)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(1163 542) rotate(-13)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(12 341) rotate(69)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(103 583) rotate(72)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(350 425) rotate(166)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(233 453) rotate(166)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(346 18) rotate(169)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(105 70) rotate(168)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(105 261) rotate(-10)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(379 219) rotate(-9)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(517 196) rotate(-9)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(1186 20) rotate(166)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(1066 48) rotate(169)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(973 599) rotate(-17)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(897 196) rotate(68)" d="M-6 0H5M1-4L5 0L1 4"/><path transform="translate(971 380) rotate(68)" d="M-6 0H5M1-4L5 0L1 4"/></g><text class="jalan" transform="translate(441 402) rotate(-13.6)" text-anchor="middle" dy=".35em">Jl. Ali Malaka</text><text class="jalan jauh" transform="translate(911 307) rotate(-13.7)" text-anchor="middle" dy=".35em">Jl. Chairil Anwar</text><text class="jalan" transform="translate(777 446) rotate(68.8)" text-anchor="middle" dy=".35em">Jl. Sultan Hasanuddin</text><text class="jalan jauh" transform="translate(608 61) rotate(62.5)" text-anchor="middle" dy=".35em">Jl. Sultan Hasanuddin</text><text class="jalan" transform="translate(463 273) rotate(76.6)" text-anchor="middle" dy=".35em">Jl. Daeng Tompo</text><text class="jalan jauh" transform="translate(288 233) rotate(-9.0)" text-anchor="middle" dy=".35em">Jl. Ranggong</text><text class="jalan" transform="translate(765 120) rotate(-22.7)" text-anchor="middle" dy=".35em">Jl. Ince Nurdin</text><text class="jalan jauh" transform="translate(1011 485) rotate(70.0)" text-anchor="middle" dy=".35em">Jl. Botolempangan</text><text class="jalan jauh" transform="translate(1072 569) rotate(-16.9)" text-anchor="middle" dy=".35em">Jl. Sawerigading</text><text class="jalan jauh" transform="translate(196 50) rotate(-12.3)" text-anchor="middle" dy=".35em">Jl. Bullo Gading</text><text class="jalan jauh" transform="translate(71 496) rotate(68.8)" text-anchor="middle" dy=".35em">Jl. Somba Opu</text><g class="tempat"><g transform="translate(683 481)"><circle r="13"/><path d="M-6-5V5M-6 2H6V5M6 2V-1H-1V2"/><text x="-20" y="6" text-anchor="end">Hotel Santika</text></g><g class="jauh" transform="translate(837 416)"><circle r="13"/><path d="M-6-5V5M-6 2H6V5M6 2V-1H-1V2"/><text x="20" y="6" text-anchor="start">Golden Tulip</text></g><g class="jauh" transform="translate(1025 109)"><circle r="13"/><path d="M-7-2L0-5L7-2L0 1ZM-4 0V4C-1 6 1 6 4 4V0"/><text x="20" y="6" text-anchor="start">SD Pundarika</text></g><g class="jauh" transform="translate(305 362)"><circle r="13"/><path d="M-7-2L0-5L7-2L0 1ZM-4 0V4C-1 6 1 6 4 4V0"/><text x="-20" y="6" text-anchor="end">SMP Gamaliel</text></g><g class="jauh" transform="translate(748 600)"><circle r="13"/><path d="M0-5V5M-5 0H5"/><text x="-20" y="6" text-anchor="end">Kimia Farma</text></g><g class="jauh" transform="translate(906 568)"><circle r="13"/><path d="M-3-6V6M-5-6V-2H-1V-6M4 6V-6C2-4 2-1 2 1H4"/><text x="20" y="6" text-anchor="start">McDonald's</text></g></g>
+<a href="https://www.google.com/maps/dir/?api=1&amp;destination=-5.14011,119.409661" target="_blank" rel="noopener" aria-label="Petunjuk arah ke Hermin Salon, Jl. Ali Malaka"><ellipse cx="600" cy="345" rx="13" ry="5" fill="#2E1519" opacity=".25"/><path transform="translate(600 345) scale(1.7)" d="M0 0C-9-11-14-18-14-25a14 14 0 0 1 28 0C14-18 9-11 0 0Z" fill="#7A1428" stroke="#fff" stroke-width="1.5"/><circle cx="600" cy="303" r="9" fill="#F0CB93"/><text class="nama" x="632" y="303">Hermin Salon<tspan x="632" dy="24">Jl. Ali Malaka No. 2</tspan></text></a></svg></div>
+ <p class="sumber">Data peta © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">kontributor OpenStreetMap</a></p>
+ <div><article><div><h3>Hermin Salon Ali Malaka</h3><p>Jl. Ali Malaka No. 2, Makassar<br>Setiap hari, 09.30–18.00</p><p class="status" hidden></p></div><a class="tombol" href="https://wa.me/6282187506859?text=Halo%20Hermin%20Salon%2C%20saya%20ingin%20reservasi%20di%20cabang%20Ali%20Malaka." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Reservasi via WhatsApp</a><a class="tautan" href="https://www.google.com/maps/dir/?api=1&amp;destination=-5.14011,119.409661" target="_blank" rel="noopener">Petunjuk Arah</a></article></div>
+</section>
+</main>
+<footer><div class="bungkus"><a class="merek" href="#">HERMIN<small>Salon, Spa &amp; Refleksiologi</small></a><a href="https://www.instagram.com/herminsalonspa/" target="_blank" rel="noopener" class="sosial" aria-label="Instagram Hermin Salon"><svg aria-hidden="true"><use href="#ig"/></svg></a><a href="https://www.tiktok.com/@salonspahermin" target="_blank" rel="noopener" class="sosial" aria-label="TikTok Hermin Salon"><svg aria-hidden="true"><use href="#tt"/></svg></a><a href="https://www.facebook.com/profile.php?id=61583151287410" target="_blank" rel="noopener" class="sosial" aria-label="Facebook Hermin Salon"><svg aria-hidden="true"><use href="#fb"/></svg></a></div></footer>
+<aside class="dok" aria-label="Hubungi dan lokasi">
+ <a href="https://wa.me/6282187506859?text=Halo%20Hermin%20Salon%2C%20saya%20ingin%20reservasi%20di%20cabang%20Ali%20Malaka." target="_blank" rel="noopener" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg><span class="label">WhatsApp</span></a>
+ <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-5.14011,119.409661" target="_blank" rel="noopener" aria-label="Lokasi"><svg aria-hidden="true"><use href="#pin"/></svg><span class="label">Lokasi</span></a>
+ <button type="button" class="musik" aria-pressed="false" aria-label="Musik latar"><svg class="dial" viewBox="0 0 48 48" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="kenop" x2="0" y2="1"><stop stop-color="#A8364C"/><stop offset="1" stop-color="#5C0E1D"/></linearGradient></defs><circle cx="24" cy="24" r="23" fill="#3B0A15"/><path class="rel-dial" d="M5.810 34.500A21 21 0 1 1 42.190 34.500"/><path class="busur" pathLength="100" d="M5.810 34.500A21 21 0 1 1 42.190 34.500"/><circle cx="24" cy="24" r="16.500" fill="url(#kenop)" stroke="#C4596C" stroke-width=".8"/><circle class="titik" cx="12.300" cy="30.750" r="1.500"/><g class="daya" stroke-linejoin="round"><path class="corong" d="M15.500 21.500h3.200l4.300-3.700v12.400l-4.300-3.700h-3.200z"/><path class="hening" d="M27 21.500l5 5M32 21.500l-5 5"/><path class="bunyi" d="M26.500 21.200a4 4 0 0 1 0 5.600M29.300 18.700a7.500 7.500 0 0 1 0 10.600"/></g></svg><span class="label">Musik <b>Off</b></span></button>
+</aside>
+<audio id="lagu" src="aset/musik-salon.mp3" loop preload="none"></audio>
+<script>
+// Ilustrasi sementara sampai foto asli salon tersedia.
+(()=>{
+ let s=7;const acak=()=>(s=s*16807%2147483647)/2147483647;
+ const warna=['#3B0A15','#560F1D','#6E1527','#7A1428','#8F2438','#A63A4C','#4A0C19'];
+ let helai='';
+ for(let i=0;i<230;i++){
+  const u=i/229,x0=-150+u*820,f=acak()*.16,a=62+26*Math.sin(u*5);let d='';
+  for(let y=-20;y<=660;y+=20){
+   const t=y/640,x=x0+a*Math.sin(t*6.2+u*2.4+f)+70*t*Math.sin(u*3.1)-40*t;
+   d+=(d?'L':'M')+x.toFixed(1)+' '+y;
+  }
+  if(i%23===0)helai+=(i?'</g>':'')+`<g class="helai" style="animation-delay:${-i/23*.9}s">`;
+  const kilau=acak()>.93;
+  helai+=`<path d="${d}" stroke="${kilau?'#D9A765':warna[acak()*warna.length|0]}" stroke-width="${kilau?1.1:(2.5+acak()*4).toFixed(1)}" opacity="${kilau?.75:.92}"/>`;
+ }
+ const bunga=(x,y,r,p)=>`<g transform="translate(${x} ${y}) rotate(${p}) scale(${r})">`+[0,72,144,216,288].map(d=>`<path transform="rotate(${d})" d="M0 0C-34-22-40-74-8-98C24-96 40-50 0 0Z" fill="url(#kelopak)" stroke="#E5CFA9" stroke-width="1"/>`).join('')+'</g>';
+ document.getElementById('seni').innerHTML=`<defs><clipPath id="l"><path d="M20 640V260a240 240 0 0 1 480 0V640Z"/></clipPath>
+ <radialGradient id="kelopak" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="98"><stop offset=".06" stop-color="#E9A93C"/><stop offset=".36" stop-color="#FBE7B4"/><stop offset=".62" stop-color="#FFFAF0"/><stop offset="1" stop-color="#FFF6EC"/></radialGradient>
+ <filter id="b" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#2A0710" flood-opacity=".5"/></filter></defs>
+ <path d="M6 640V260a254 254 0 0 1 508 0V640" fill="none" stroke="#B98A44" stroke-width="1.5"/>
+ <g clip-path="url(#l)"><rect width="520" height="640" fill="#4A0C19"/><g fill="none" stroke-linejoin="round">${helai}</g></g></g>
+ <g filter="url(#b)">${bunga(126,498,1.08,12)}${bunga(262,566,.8,48)}${bunga(52,598,.66,-20)}</g>`;
+})();
+// Tab layanan: tanpa JavaScript semua harga tetap tampil.
+(()=>{
+ const tab=document.querySelector('.tab'),tombol=[...tab.children];
+ const buka=b=>tombol.forEach(t=>{const ya=t===b;t.setAttribute('aria-pressed',ya);document.getElementById('p-'+t.dataset.p).hidden=!ya});
+ const halus=matchMedia('(prefers-reduced-motion:no-preference)');
+ tombol.forEach(t=>t.onclick=()=>{if(t.getAttribute('aria-pressed')==='true')return;buka(t);if(halus.matches)document.getElementById('p-'+t.dataset.p).animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:380,easing:'ease-out'});t.scrollIntoView({inline:'center',block:'nearest'})});tab.hidden=false;buka(tombol[0]);
+ const menu=document.querySelector('.menu');menu.querySelector('div').onclick=()=>menu.open=false;
+ // Klik di luar atau Esc menutup menu.
+ const semua=[menu];
+ addEventListener('click',e=>semua.forEach(d=>{if(!d.contains(e.target))d.open=false}));
+ addEventListener('keydown',e=>{if(e.key==='Escape')semua.forEach(d=>d.open=false)});
+ const rel=document.querySelector('.rel');
+ document.querySelectorAll('.geser button').forEach(b=>b.onclick=()=>rel.scrollBy({left:b.dataset.g*(rel.firstElementChild.offsetWidth+24),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));
+})();
+// Status buka dan reservasi cepat. Semua waktu memakai jam Makassar (UTC+8), apa pun zona waktu pengunjung.
+(()=>{
+ const BUKA=9.5,TUTUP=18,AKHIR=17; // AKHIR = pilihan jam reservasi terakhir
+ const kini=()=>{const d=new Date(Date.now()+288e5);return{jam:d.getUTCHours()+d.getUTCMinutes()/60,tgl:n=>new Date(+d+n*864e5).toISOString().slice(0,10)}};
+ const status=()=>{const {jam}=kini(),ya=jam>=BUKA&&jam<TUTUP;document.querySelectorAll('.status').forEach(e=>{e.hidden=false;e.classList.toggle('ya',ya);e.textContent=ya?'Sedang buka':'Sedang tutup'})};
+ const el=id=>document.getElementById('r-'+id),layanan=el('layanan'),hari=el('hari'),jam=el('jam'),kirim=el('kirim'),balon=document.querySelector('.balon');
+ // Daftar layanan dibaca dari daftar harga di halaman ini
+ document.querySelectorAll('.panel').forEach(p=>{const g=document.createElement('optgroup');g.label=p.querySelector('h3').textContent;
+  p.querySelectorAll('tbody th,.harga span').forEach(s=>{const k=s.querySelector('small');g.append(new Option(s.firstChild.textContent+(k?' ('+k.textContent+')':'')))});layanan.append(g)});
+ for(let j=BUKA;j<=AKHIR;j+=.5)jam.append(new Option(String(Math.floor(j)).padStart(2,'0')+'.'+(j%1?'30':'00'),j));
+ const susun=()=>{
+  const k=kini(),awal=k.tgl(k.jam<AKHIR?0:1);hari.min=awal;if(!hari.value||hari.value<awal)hari.value=awal;
+  for(const o of jam.options)o.disabled=hari.value===k.tgl(0)&&+o.value<=k.jam;
+  if(!jam.selectedOptions[0]||jam.selectedOptions[0].disabled)jam.value=[...jam.options].find(o=>!o.disabled).value;
+  const t=new Date(hari.value+'T00:00Z').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+  const pesan=`Halo Hermin Salon, saya ingin reservasi ${layanan.value} pada ${t}, pukul ${jam.selectedOptions[0].text} WITA. Apakah jadwalnya tersedia?`;
+  if(balon.textContent!==pesan)balon.textContent=pesan;kirim.href='https://wa.me/6282187506859?text='+encodeURIComponent(pesan);
+ };
+ const segar=()=>{status();if(document.activeElement!==hari)susun()};
+ [layanan,jam].forEach(e=>e.onchange=susun);hari.onchange=hari.onblur=susun;kirim.addEventListener('click',susun);
+ document.querySelector('.isian').hidden=false;segar();setInterval(segar,6e4);document.addEventListener('visibilitychange',segar);
+})();
+// Musik latar: mulai hanya bila ditekan, berhenti sementara saat halaman tidak terlihat.
+(()=>{
+ const lagu=document.getElementById('lagu'),tombol=document.querySelector('.musik'),tulisan=tombol.querySelector('b');let nyala=false,jeda;
+ const tampil=()=>{tombol.setAttribute('aria-pressed',nyala);tulisan.textContent=nyala?'On':'Off'};
+ const volume=(ke,selesai)=>{clearInterval(jeda);jeda=setInterval(()=>{const v=lagu.volume+(ke>lagu.volume?.04:-.04),sampai=Math.abs(ke-lagu.volume)<=.04;lagu.volume=sampai?ke:v;if(sampai||lagu.volume!==v){clearInterval(jeda);selesai&&selesai()}},40)};
+ const mati=()=>{nyala=false;tampil()};
+ const putar=()=>lagu.play().then(()=>{if(nyala)volume(.6);else lagu.pause()}).catch(mati);
+ lagu.volume=0;
+ tombol.onclick=()=>{nyala=!nyala;tampil();if(nyala)putar();else volume(0,()=>lagu.pause())};
+ document.addEventListener('visibilitychange',()=>{if(!nyala)return;if(document.hidden){clearInterval(jeda);lagu.pause()}else putar()});
+})();
+</script>
+</body>
+</html>
